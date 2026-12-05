@@ -60,10 +60,8 @@ function cleanWineName(raw) {
   // Strip image alt-style suffixes like "Wine - Last Bottle"
   name = name.replace(/\s*Wine\s*[-–]\s*Last Bottle.*/i, '').trim();
 
-  // Remove trailing 4-digit vintage year (we search without it for broader results)
-  if (/\d{4}$/.test(name)) {
-    name = name.slice(0, -4).trim();
-  }
+  // Keep the vintage year: the background search uses it to put that vintage
+  // first, and retries without it if the full name finds nothing.
 
   // Remove non-vintage markers
   name = name.replace(/\bN\.?V\.?\b/gi, '').trim();
