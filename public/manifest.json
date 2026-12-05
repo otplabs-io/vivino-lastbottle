@@ -9,7 +9,7 @@
     "48": "icon48.png",
     "128": "icon128.png"
   },
-  "permissions": ["storage", "unlimitedStorage", "activeTab"],
+  "permissions": ["storage"],
   "host_permissions": ["*://www.vivino.com/*", "*://api.vivino.com/*"],
   "content_scripts": [
     {
