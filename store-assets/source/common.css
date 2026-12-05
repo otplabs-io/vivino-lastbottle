@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=block');
+:root { --wine:#6B1A2B; --wine-dk:#4E1220; --wine-lt:#8A2438; --cream:#F7EFE6; --paper:#FBF7F2; --ink:#2A1A1E; --muted:#6E5A5F; --gold:#E8B03B; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { overflow:hidden; }
+body { font-family:Inter, system-ui, sans-serif; color:var(--ink); -webkit-font-smoothing:antialiased; }
+.serif { font-family:Fraunces, Georgia, serif; }
+.shot { position:relative; width:1280px; height:800px; background:var(--cream); overflow:hidden; }
+.shot .text { position:absolute; left:84px; top:0; bottom:0; width:470px; display:flex; flex-direction:column; justify-content:center; gap:22px; }
+.eyebrow { display:flex; align-items:center; gap:10px; font-size:15px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:var(--wine); }
+.eyebrow svg { width:48px; height:48px; margin:-8px -4px -8px -8px; }
+h1 { font-family:Fraunces, Georgia, serif; font-weight:700; font-size:52px; line-height:1.06; color:var(--wine-dk); letter-spacing:-.01em; }
+.lede { font-size:20px; line-height:1.5; color:var(--muted); }
+.shot img.ui { position:absolute; border-radius:14px; box-shadow:0 24px 60px rgba(78,18,32,.22), 0 4px 14px rgba(78,18,32,.12); background:#fff; }
+.callout { position:absolute; display:flex; align-items:center; justify-content:flex-end; }
+.callout span { background:var(--wine); color:#fff; font-size:15px; font-weight:600; padding:6px 13px; border-radius:999px; white-space:nowrap; box-shadow:0 4px 12px rgba(78,18,32,.2); }
+.callout i { display:block; height:2px; background:var(--wine); flex:none; }
+.callout b { width:10px; height:10px; border-radius:50%; background:var(--wine); border:2px solid #fff; flex:none; box-shadow:0 0 0 1px var(--wine); }
+.chips { display:flex; gap:12px; margin-top:6px; }
+.chip { background:#fff; border-radius:12px; padding:12px 18px; box-shadow:0 2px 10px rgba(78,18,32,.08); }
+.chip small { display:block; font-size:12px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+.chip strong { display:block; font-family:Fraunces, Georgia, serif; font-size:30px; color:var(--wine-dk); margin-top:2px; }
+.chip.hi { background:var(--wine); } .chip.hi small { color:#F1D9DE; } .chip.hi strong { color:#fff; }
+
+.on-dark svg { filter:drop-shadow(0 6px 14px rgba(0,0,0,.35)); }

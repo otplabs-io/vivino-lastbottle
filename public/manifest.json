@@ -4,9 +4,12 @@
   "description": "See crowd-sourced ratings, reviews, prices, and more on LastBottleWines.com's daily offers.",
   "manifest_version": 3,
   "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
     "128": "icon128.png"
   },
-  "permissions": ["unlimitedStorage", "activeTab"],
+  "permissions": ["storage", "unlimitedStorage", "activeTab"],
   "host_permissions": ["*://www.vivino.com/*", "*://api.vivino.com/*"],
   "content_scripts": [
     {
