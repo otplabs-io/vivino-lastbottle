@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.mq { width:1400px; height:560px; background:radial-gradient(90% 140% at 0% 0%, #8A2438 0%, #5C1222 55%, #3F0C18 100%); color:#fff; position:relative; overflow:hidden; }
+.mq .left { position:absolute; left:96px; top:0; bottom:0; width:600px; display:flex; flex-direction:column; justify-content:center; gap:20px; }
+.mq .left svg { width:104px; height:104px; margin:-16px 0 0 -16px; }
+.mq h2 { font-family:Fraunces, Georgia, serif; font-size:64px; line-height:1.02; font-weight:700; }
+.mq p { font-size:24px; line-height:1.4; color:#F1D9DE; max-width:520px; }
+.mq .card { position:absolute; left:770px; top:34px; width:340px; border-radius:14px; box-shadow:0 30px 70px rgba(0,0,0,.45); transform:rotate(-3deg); }
+.mq .deal { position:absolute; left:1150px; top:170px; display:flex; flex-direction:column; gap:14px; }
+.mq .deal .chip { box-shadow:0 14px 30px rgba(0,0,0,.3); }
+.mq .ring { position:absolute; right:-160px; bottom:-220px; width:620px; height:620px; border-radius:50%; background:rgba(255,255,255,.04); }
+</style>
+<div class="mq on-dark"><div class="ring"></div>
+  <div class="left"><svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7C65B"/><stop offset="1" stop-color="#DB9A1F"/></linearGradient></defs><defs><mask id="m" maskUnits="userSpaceOnUse" x="-80" y="-80" width="160" height="160"><path d="M0 -46 L28 -18 V36 Q28 44 20 44 H-20 Q-28 44 -28 36 V-18 Z" fill="white" stroke="white" stroke-width="5" stroke-linejoin="round"/><circle cx="0" cy="-26" r="5.5" fill="black"/><path d="M-4 -14 H4 V-10.5 H3 V-1 C3 3 12 5 12 13 V34 a4 4 0 0 1 -4 4 H-8 a4 4 0 0 1 -4 -4 V13 C-12 5 -3 3 -3 -1 V-10.5 H-4 Z" fill="black"/></mask></defs><g transform="translate(64 64) rotate(-45) scale(.9) translate(0 1)"><rect x="-80" y="-80" width="160" height="160" fill="url(#gold)" mask="url(#m)"/></g></svg><h2>LastBottle Assistant</h2><p>Ratings and market prices beside every Last Bottle offer, so you know a deal when you see one.</p></div>
+  <img class="card" src="crop-sidebar-top.png">
+  <div class="deal"><div class="chip hi"><small>Last Bottle</small><strong>$95</strong></div><div class="chip"><small>Market avg</small><strong>$159.85</strong></div></div>
+</div>

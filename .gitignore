@@ -10,3 +10,6 @@ node_modules/
 
 # Build output
 .parcel-cache/
+
+# macOS Finder files
+.DS_Store
