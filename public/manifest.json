@@ -6,7 +6,7 @@
   "icons": {
     "128": "icon128.png"
   },
-  "permissions": ["unlimitedStorage", "activeTab"],
+  "permissions": ["storage", "unlimitedStorage", "activeTab"],
   "host_permissions": ["*://www.vivino.com/*", "*://api.vivino.com/*"],
   "content_scripts": [
     {
