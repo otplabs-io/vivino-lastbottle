@@ -2,7 +2,11 @@ import fetch from 'node-fetch';
 
 // The Vivino website embeds full search results as JSON in the page HTML
 // under the key "initialExploreResults". No authentication required.
-const SEARCH_BASE = 'https://www.vivino.com/search/wines';
+// /search/wines now redirects to /en/explore and drops extra query params,
+// so we request the explore page directly. By default it only lists wines
+// that are buyable on Vivino; include_non_buyable_wines=true returns every
+// match (unbuyable ones still get a median price from the price API).
+const SEARCH_BASE = 'https://www.vivino.com/en/explore';
 
 // The price API returns median market prices. Also works without auth.
 const PRICE_URL = 'https://api.vivino.com/v/9.0.0/vintages/_prices';
@@ -65,7 +69,10 @@ function extractEmbeddedResults(html) {
 }
 
 async function fetchSearchPage(wineName) {
-  const url = SEARCH_BASE + '?q=' + encodeURIComponent(wineName);
+  const url = SEARCH_BASE + '?' + buildQueryString({
+    search_term: wineName,
+    include_non_buyable_wines: 'true',
+  });
   const response = await fetch(url, {
     headers: {
       'User-Agent':
